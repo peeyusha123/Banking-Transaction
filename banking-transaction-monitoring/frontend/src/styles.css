@@ -1,0 +1,4 @@
+body { background: #f8fafc; color: #111827; }
+input { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box }
+button { padding: 8px 12px; margin-top: 8px }
+label { display: block; font-size: 14px }
